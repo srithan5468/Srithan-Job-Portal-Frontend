@@ -5,18 +5,17 @@
 
 /* GLOBAL STYLES */
 body {
-  /* Applying the Light Gray background for a modern dashboard look */
   background-color: #F0F2F5; /* Light Gray */
   margin: 0;
-  font-family: 'Roboto', sans-serif; /* Primary body font */
+  font-family: 'Roboto', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  color: #333333; /* Dark Gray for main body text */
+  color: #333333; 
   line-height: 1.6;
 }
 
 h1, h2, h3, h4, h5, h6 {
-    font-family: 'Poppins', sans-serif; /* Headings font */
+    font-family: 'Poppins', sans-serif;
     color: #1A2B42; /* Dark Blue Heading */
     margin-top: 0;
     margin-bottom: 0.8em;
@@ -24,7 +23,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* --- HEADER & NAVIGATION --- */
 .app-header {
-    background-color: #1A2B42; /* Dark Blue Header Background */
+    background-color: #1A2B42; 
     padding: 15px 40px; 
     display: flex;
     justify-content: space-between;
@@ -33,7 +32,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .app-header h1 {
-    color: #FFFFFF; /* White text for logo */
+    color: #FFFFFF; 
     font-size: 28px;
     margin: 0;
 }
@@ -57,23 +56,22 @@ h1, h2, h3, h4, h5, h6 {
     color: #FFFFFF;
 }
 
-.app-header nav a.active-link { /* For current active link */
+.app-header nav a.active-link { 
     color: #FFFFFF;
     background-color: #2196F3; /* Vibrant Blue for active */
 }
 
 /* --- MAIN CONTENT LAYOUT --- */
 .main-content-area {
-    padding: 40px; /* Generous padding for content */
-    max-width: 1200px; /* Max width for readability */
-    margin: 0 auto; /* Center content */
+    padding: 40px; 
+    max-width: 1200px; 
+    margin: 0 auto; 
 }
 
 
 /* --- JOB CARD LISTING GRID --- */
 .job-listing-grid {
     display: grid;
-    /* Default: Two columns for desktop/laptop */
     grid-template-columns: 1fr 1fr; 
     gap: 25px;
     margin-top: 20px;
@@ -221,9 +219,8 @@ h1, h2, h3, h4, h5, h6 {
 
 /* --- UTILITY CLASSES --- */
 .text-center {
-    text-align: center; /* Utility class to center content */
+    text-align: center; /* ✅ Centering utility */
 }
-
 
 /* Base Code styles remain */
 code {

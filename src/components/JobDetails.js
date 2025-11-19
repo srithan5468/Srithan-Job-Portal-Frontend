@@ -84,11 +84,10 @@ const JobDetails = () => {
                             value={resumeUrl}
                             onChange={(e) => setResumeUrl(e.target.value)}
                             required
-                            // Applying standard input styling with margin-bottom for space
                             style={{ width: '100%', padding: '12px', borderRadius: '6px', border: '1px solid #E0E0E0', marginBottom: '15px' }} 
                         />
                         
-                        {/* ✅ NEW: Container to center the button */}
+                        {/* ✅ Apply text-center utility */}
                         <div className="text-center" style={{ marginTop: '10px' }}>
                             <button type="submit" className="primary-button">Apply Now</button>
                         </div>
