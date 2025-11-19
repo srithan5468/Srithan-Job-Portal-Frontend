@@ -1,13 +1,272 @@
+/* src/index.css - FINAL PROFESSIONAL VERSION */
+
+/* --- IMPORT GOOGLE FONTS --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap');
+
+/* GLOBAL STYLES */
 body {
+  /* Applying the Light Gray background for a modern dashboard look */
+  background-color: #F0F2F5; /* Light Gray */
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  font-family: 'Roboto', sans-serif; /* Primary body font */
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  color: #333333; /* Dark Gray for main body text */
+  line-height: 1.6;
 }
 
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif; /* Headings font */
+    color: #1A2B42; /* Dark Blue Heading */
+    margin-top: 0;
+    margin-bottom: 0.8em;
+}
+
+/* --- HEADER & NAVIGATION --- */
+.app-header {
+    background-color: #1A2B42; /* Dark Blue Header Background */
+    padding: 15px 40px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.app-header h1 {
+    color: #FFFFFF; /* White text for logo */
+    font-size: 28px;
+    margin: 0;
+}
+
+.app-header nav {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.app-header nav a {
+    text-decoration: none;
+    color: #F0F2F5; 
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.app-header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.1); 
+    color: #FFFFFF;
+}
+
+.app-header nav a.active-link { /* For current active link */
+    color: #FFFFFF;
+    background-color: #2196F3; /* Vibrant Blue for active */
+}
+
+/* --- MAIN CONTENT LAYOUT --- */
+.main-content-area {
+    padding: 40px; /* Generous padding for content */
+    max-width: 1200px; /* Max width for readability */
+    margin: 0 auto; /* Center content */
+}
+
+
+/* --- JOB CARD LISTING GRID --- */
+.job-listing-grid {
+    display: grid;
+    /* Default: Two columns for desktop/laptop */
+    grid-template-columns: 1fr 1fr; 
+    gap: 25px;
+    margin-top: 20px;
+}
+.job-card {
+    background-color: #FFFFFF; 
+    border: none; 
+    padding: 25px; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); 
+    transition: transform 0.2s ease-in-out; 
+}
+
+.job-card:hover {
+    transform: translateY(-5px); 
+}
+
+.job-card h3 {
+    color: #1A2B42; 
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.job-card p {
+    color: #666666; 
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* --- BUTTON STYLES --- */
+.primary-button {
+    background-color: #2196F3;
+    color: white;
+    padding: 12px 25px; 
+    border: none;
+    border-radius: 6px; 
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    text-decoration: none; 
+    display: inline-block; 
+}
+
+.primary-button:hover {
+    background-color: #1976D2; 
+    transform: translateY(-1px); 
+}
+
+
+/* --- AUTHENTICATION (Login/Register) CONTAINER --- */
+.auth-container {
+    background-color: #FFFFFF; 
+    max-width: 480px; 
+    margin: 80px auto; 
+    padding: 40px 50px; 
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); 
+    text-align: center;
+}
+
+.auth-container h3 {
+    color: #1A2B42; 
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.auth-container input, 
+.auth-container select {
+    width: 100%;
+    padding: 12px 15px; 
+    border: 1px solid #E0E0E0; 
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+    color: #333333;
+    transition: border-color 0.2s;
+}
+
+.auth-container input:focus,
+.auth-container select:focus {
+    outline: none;
+    border-color: #2196F3; 
+    box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.2); 
+}
+
+.auth-container .primary-button {
+    width: 100%;
+    margin-top: 20px; 
+    padding: 14px 25px; 
+    font-size: 18px;
+}
+
+.auth-container p a {
+    color: #2196F3; 
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-container p a:hover {
+    text-decoration: underline;
+}
+
+/* Success/Error Messages */
+.message-success {
+    color: #4CAF50; /* Success Green */
+    font-weight: 500;
+    margin-top: 15px;
+}
+
+.message-error {
+    color: #F44336; /* Error Red */
+    font-weight: 500;
+    margin-top: 15px;
+}
+
+/* --- DASHBOARD & PROFILE STYLES --- */
+
+/* General dashboard container for clean sections */
+.dashboard-panel {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.job-seeker-dashboard {
+    text-align: center;
+}
+
+.job-seeker-dashboard p {
+    font-size: 18px;
+    color: #555555;
+    margin-bottom: 25px;
+}
+
+
+/* --- UTILITY CLASSES --- */
+.text-center {
+    text-align: center; /* Utility class to center content */
+}
+
+
+/* Base Code styles remain */
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+/* ======================================================= */
+/* 📱 RESPONSIVE DESIGN (FOR MOBILE/TABLET SCREENS) */
+/* ======================================================= */
+
+@media (max-width: 768px) {
+    /* Adjust main content spacing */
+    .main-content-area {
+        padding: 20px 10px;
+    }
+    
+    /* Reduce padding and center logo for small screens */
+    .app-header {
+        padding: 15px 20px;
+        flex-direction: column; /* Stack logo and nav vertically */
+        text-align: center;
+    }
+    .app-header h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+    .app-header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 5px;
+    }
+
+    /* Full-width job cards for mobile */
+    .job-listing-grid {
+        grid-template-columns: 1fr; /* Single column layout */
+        gap: 20px;
+    }
+
+    /* Adjust auth forms slightly smaller */
+    .auth-container {
+        max-width: 90%;
+        margin: 40px auto;
+        padding: 30px;
+    }
 }
