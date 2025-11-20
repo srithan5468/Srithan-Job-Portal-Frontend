@@ -1,21 +1,20 @@
 // src/api.js
 import axios from 'axios';
 
-// Create a custom instance of Axios
+// Create a custom instance of Axios for your deployed backend
 const api = axios.create({
-  baseURL: 'http://localhost:8080/', // Base URL for all backend calls
+  baseURL: 'https://srithan-job-portal-backend.onrender.com/', // ✅ Updated Render backend URL
 });
 
-// Add a request interceptor
+// Add a request interceptor to attach JWT token
 api.interceptors.request.use(
   (config) => {
-    // Retrieve the token from local storage
     const token = localStorage.getItem('user_token');
 
-    // If the token exists, attach it to the Authorization header
     if (token) {
       config.headers['Authorization'] = `Bearer ${token}`;
     }
+
     return config;
   },
   (error) => {

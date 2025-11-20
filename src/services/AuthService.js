@@ -1,7 +1,7 @@
 // src/services/AuthService.js
 import axios from 'axios';
 
-const API_URL = 'http://localhost:8080/auth/'; 
+const API_URL = 'https://srithan-job-db.onrender.com/auth/';
 
 const register = (name, email, password, role) => {
   return axios.post(API_URL + 'register', {
